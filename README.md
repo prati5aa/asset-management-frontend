@@ -515,4 +515,8 @@ cd client && npm run dev
 ```bash
 # Demo link:
 https://asset-management-frontend-umber.vercel.app/
+
+#credential for admin
+email: admin@gmail.com
+pw: admin
 ```
