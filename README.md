@@ -512,6 +512,7 @@ cd client && npm install
 cd server && npm start   
 cd client && npm run dev  
 ```
-
-Server runs on `http://localhost:5000`  
-Client runs on `http://localhost:5173`
+```bash
+# Demo link:
+https://asset-management-frontend-umber.vercel.app/
+```
